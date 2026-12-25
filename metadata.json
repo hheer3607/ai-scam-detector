@@ -1,0 +1,8 @@
+{
+  "name": "Remix AI Scam Detector",
+  "description": "Paste any suspicious message or link. AI analyzes it for global scams and explains whether it is a scam or safe in your chosen language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
